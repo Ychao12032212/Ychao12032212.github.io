@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Yu Chao"
+title: "Yu Chao (余潮)"
 author_profile: true
 redirect_from:
   - /about/
