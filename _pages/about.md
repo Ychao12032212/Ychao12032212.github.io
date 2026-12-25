@@ -21,12 +21,13 @@ My research lies at the intersection of wireless communications and sensing, wit
 
 ## Highlights
 
-- Developed **mmAlert**, a 60-GHz ISAC prototype for joint signal-source localization and passive target tracking. Real-world experiments achieved localization errors of 0.07–0.76 m and trajectory-tracking errors of 0.20–0.29 m.
-- Proposed a drone-enabled dual-antenna FDoA localization approach, achieving 0.49–0.79 m localization error with commercial Wi-Fi devices.
-- Developed passive handwriting reconstruction with weak mmWave communication signals, with 90% of reconstruction errors below 6 mm.
-- Worked with Huawei, HONOR, ZTE, and National Instruments on 6G communications, Wi-Fi standards, and sensing systems.
+- [**mmAlert**](/research/#mmalert) locates transmitters and tracks people or robots indoors with decimeter-level accuracy, even when transmitter positions are unknown.
+- [**mmSLAT**](/research/#mmslat) uses simulation to adapt indoor sensing to new rooms where few labeled trajectories are available.
+- [**FOCUS**](/research/#focus) uses a single drone to locate a Wi-Fi transmitter outdoors with decimeter-level accuracy. Our [**multi-source study**](/research/#drone-sources) extends this approach to transmitters sharing a channel.
+- **Contactless handwriting** tracking reconstructs handwriting strokes from weak mmWave signals, even when the direct signal path is blocked.
+- **Wi-Fi scheduling** coordinates traffic across two channels to reduce delays and playback stalls on mobile devices.
 
-## Publications
+## Selected Publications
 
 [1] C. Yu, B. Lv, C. Chen, J. Zhang, and R. Wang, “mmAlert: A Simultaneous Device Localization and Target Tracking System via Cooperative Passive Sensing,” *IEEE Transactions on Wireless Communications*, vol. 25, pp. 18185–18198, 2026. [DOI](https://doi.org/10.1109/TWC.2026.3698942)
 
@@ -40,4 +41,4 @@ My research lies at the intersection of wireless communications and sensing, wit
 - **M.Eng. in Electronic Science and Technology**, SUSTech, 2020–2023
 - **B.Eng. in Electronic Information Science and Technology**, Qingdao University of Technology, 2015–2019
 
-
+[All publications and patents](/publications/)
