@@ -37,3 +37,7 @@
     "layout/sidebar",
     "layout/json_cv"
 ;
+
+#wechat-qr:not([open]) { display:none !important; }
+#wechat-qr[open] { display:block; position:fixed; inset:0; margin:auto; height:fit-content; max-height:92vh; overflow:auto; box-sizing:border-box; }
+#wechat-qr::backdrop { background:rgba(0,0,0,.45); }

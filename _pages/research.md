@@ -7,7 +7,15 @@ author_profile: true
 
 <div class="research-projects">
 <p>How much can we learn about a moving person or a hidden transmitter from ordinary communication signals? I build and test wireless sensing systems in indoor spaces and outdoor flight experiments.</p>
-<nav aria-label="Research projects"><a href="#mmalert">01 · mmAlert</a> &nbsp; / &nbsp; <a href="#mmslat">02 · mmSLAT</a> &nbsp; / &nbsp; <a href="#focus">03 · Drone localization</a></nav>
+<nav aria-label="Research projects"><a href="#mmalert">01 · mmAlert</a> &nbsp; / &nbsp; <a href="#mmslat">02 · mmSLAT</a> &nbsp; / &nbsp; <a href="#focus">03 · Drone localization</a> &nbsp; / &nbsp; <a href="#passive-isac">Video demo</a></nav>
+<section id="passive-isac" style="scroll-margin-top:100px">
+<h2>mmWave Passive ISAC</h2>
+<p>Our prototype uses millimeter-wave communication signals for <strong>breathing detection</strong>, <strong>hand gesture recognition</strong> and <strong>link blockage prediction</strong>. In the gesture demo, compare the hand movements in the lab footage with their Doppler patterns and the predicted gesture labels. The final segment shows how the system warns of an approaching blocker at different walking speeds.</p>
+<video id="isac-video" controls playsinline preload="none" width="1676" height="1080" style="display:block;width:100%;height:auto;max-width:720px;margin:0 auto;border-radius:8px;background:#000" aria-label="mmWave passive ISAC laboratory demonstration" poster="/images/research/isac-demo.jpg" src="/videos/passive-isac.mp4"></video>
+<p style="font-size:.85em;margin-top:.6em">Silent demo · 1:11 &nbsp; <a href="/videos/passive-isac.mp4">Open video</a></p>
+<p style="font-size:.9em"><a href="/videos/passive-isac.mp4#t=8" onclick="const v=document.getElementById('isac-video');v.currentTime=8;v.play();return false">00:08 Breathing detection</a> · <a href="/videos/passive-isac.mp4#t=17" onclick="const v=document.getElementById('isac-video');v.currentTime=17;v.play();return false">00:17 Hand gesture recognition</a> · <a href="/videos/passive-isac.mp4#t=33" onclick="const v=document.getElementById('isac-video');v.currentTime=33;v.play();return false">00:33 Blockage prediction</a></p>
+<p>Related papers: <a href="https://doi.org/10.1109/VTC2022-Spring54318.2022.9860809">Passive Motion Detection via mmWave Communication System</a> (VTC 2022) and <a href="https://doi.org/10.1109/LWC.2023.3304320">mmAlert: mmWave Link Blockage Prediction via Passive Sensing</a> (IEEE WCL 2023).</p>
+</section>
 <h2 id="mmalert" style="scroll-margin-top:100px">01 · mmAlert</h2>
 <h3>Locating devices while tracking a moving target</h3>
 <p>Tracking a person from radio reflections usually requires knowing where the transmitters are. In an uplink network those positions can be unknown. Can the motion of the person help locate the transmitters themselves?</p>

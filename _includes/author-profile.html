@@ -175,11 +175,7 @@
   </div>
 </div>
 {% if author.wechat_qr %}
-<style>
-#wechat-qr:not([open]) { display:none !important; }
-#wechat-qr[open] { display:block; position:fixed; inset:0; margin:auto; height:fit-content; max-height:92vh; overflow:auto; box-sizing:border-box; }
-#wechat-qr::backdrop { background:rgba(0,0,0,.45); }
-</style>
+
 <dialog id="wechat-qr" aria-labelledby="wechat-title" style="width:min(88vw,252px);padding:12px;border:0;border-radius:16px;background:#fff;color:#172635;text-align:center;box-shadow:0 10px 60px #0004" onclick="if(event.target===this)this.close()">
   <form method="dialog" style="margin:0;padding:0;background:none;border:none">
     <button aria-label="关闭" style="float:right;background:none;border:0;color:#455;font-size:22px;cursor:pointer">×</button>
