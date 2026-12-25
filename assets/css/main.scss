@@ -41,3 +41,8 @@
 #wechat-qr:not([open]) { display:none !important; }
 #wechat-qr[open] { display:block; position:fixed; inset:0; margin:auto; height:fit-content; max-height:92vh; overflow:auto; box-sizing:border-box; }
 #wechat-qr::backdrop { background:rgba(0,0,0,.45); }
+
+@media screen and (min-width: 1024px) and (max-height: 720px) {
+  .sidebar.sticky { top: 0; height: 100vh; box-sizing: border-box; padding-bottom: 2em; }
+  .page__footer { position: relative; }
+}

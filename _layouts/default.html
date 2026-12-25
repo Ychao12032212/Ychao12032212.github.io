@@ -25,6 +25,13 @@ layout: compress
       </footer>
     </div>
 
+    {% if site.author.wechat_qr %}
+<dialog id="wechat-qr" aria-label="微信公众号" style="position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;max-width:96vw;max-height:96vh;padding:0;border:0;border-radius:10px;background:white;box-shadow:0 8px 32px #0004" onclick="this.close()">
+  <button type="button" aria-label="关闭二维码" style="display:block;margin:0;padding:0;border:none;background:white;cursor:zoom-out">
+    <img loading="lazy" style="display:block;width:min(172px,80vw,75vh);height:auto;margin:0;border:0;border-radius:0" src="{{ site.author.wechat_qr | prepend: "/images/" | relative_url }}" alt="微信公众号二维码">
+  </button>
+</dialog>
+    {% endif %}
     {% include scripts.html %}
 
   </body>
