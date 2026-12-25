@@ -99,8 +99,8 @@
       {% if author.artstation %}
         <li><a href="https://www.artstation.com/{{ author.artstation }}"><i class="fab fa-fw fa-artstation icon-pad-right" aria-hidden="true"></i>Artstation</a></li>
       {% endif %}        
-      {% if author.bluesky %}
-        <li><a href="https://bsky.app/profile/{{ author.bluesky }}"><i class="fab fa-fw fa-bluesky icon-pad-right" aria-hidden="true"></i>Bluesky</a></li>
+      {% if author.wechat_qr %}
+        <li><a href="{{ author.wechat_qr | prepend: "/images/" | prepend: base_path }}" aria-haspopup="dialog" onclick="const box=document.getElementById('wechat-qr'); if(box.showModal){box.showModal();return false}"><i class="fab fa-fw fa-weixin icon-pad-right" style="color:#07b85c" aria-hidden="true"></i>微信公众号</a></li>
       {% endif %}
       {% if author.facebook %}
         <li><a href="https://www.facebook.com/{{ author.facebook }}"><i class="fab fa-fw fa-facebook-f icon-pad-right" aria-hidden="true"></i>Facebook</a></li>
@@ -174,3 +174,13 @@
     </ul>
   </div>
 </div>
+{% if author.wechat_qr %}
+<dialog id="wechat-qr" aria-labelledby="wechat-title" style="width:min(88vw,390px);padding:20px;border:0;border-radius:16px;background:#fff;color:#172635;text-align:center;box-shadow:0 10px 60px #0004" onclick="if(event.target===this)this.close()">
+  <form method="dialog" style="margin:0;padding:0;background:none;border:none">
+    <button aria-label="关闭" style="float:right;background:none;border:0;color:#455;font-size:22px;cursor:pointer">×</button>
+    <strong id="wechat-title" style="display:block;font-size:18px;padding-left:24px">微信公众号</strong>
+  </form>
+  <img loading="lazy" style="display:block;width:100%;max-width:330px;margin:12px auto;border-radius:0" src="{{ author.wechat_qr | prepend: "/images/" | prepend: base_path }}" alt="微信公众号二维码">
+  <span style="font-size:14px">请用微信扫码，或保存图片后在微信中识别</span>
+</dialog>
+{% endif %}
